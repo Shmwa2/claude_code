@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>メモアプリ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📝 メモアプリ</h1>
+
+        <div class="memo-input">
+            <input type="text" id="memoTitle" placeholder="タイトルを入力">
+            <textarea id="memoContent" placeholder="メモの内容を入力してください..."></textarea>
+            <button id="addMemo">メモを追加</button>
+        </div>
+
+        <div class="memo-list">
+            <h2>保存されたメモ</h2>
+            <div id="memoContainer"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
